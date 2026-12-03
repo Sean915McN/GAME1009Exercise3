@@ -1,3 +1,22 @@
+<<<<<<< HEAD
+
+=======
+
+This is a README.md file containing a short description of an imaginary game, app,
+or other small project.
+You do not need to build an actual game or application. The purpose of this exercise is to
+practice the version-control workflow. There is not actually a short description this is just words words words words words words words words words words words words words words words words words words words words words words words words words words words to make merging harder
+
+
+
+this is a imaginary picture game where there are pictures with text files explaining the details of the pictures... 100% no cap totally legit :sunglasses:
+
+>>>>>>> 2a40275b18229ded0953b9b32e9e9ed541d31178
+
+
+
+
+
 According to all known laws of aviation, there is no way a bee should be able to fly.
 Its wings are too small to get its fat little body off the ground.
 The bee, of course, flies anyway because bees don't care what humans think is impossible.
